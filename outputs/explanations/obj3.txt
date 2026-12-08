@@ -1,0 +1,8 @@
+Black box: cancel (P(cancel) = 0.63)
+Neighborhood: 1500 points (gaussian), share of 'cancel' = 0.78; concepts in the lattice fragment: 2968
+
+Concept 1 (#2398): IF lead_time ≥ 34 AND total_of_special_requests ≤ 0 AND market_segment = Online TA  →  cancel
+   extent = 1176 neighbors (support 0.78), purity = 0.95, weighted purity = 0.96, stability = 0.45
+   full intent: lead_time ≥ 34; total_nights ≥ 2; adults ≥ 1; adr ≥ 69; total_of_special_requests ≤ 0; market_segment = Online TA
+
+Quality on an independent neighborhood: fidelity = 0.934, weighted_fidelity = 0.942, coverage = 0.972, precision = 0.943, baseline_const = 0.763, n_concepts = 1, avg_intent_size = 6.000, avg_rule_len = 3.000, n_features_used = 6, lattice_size = 2968, failed = False

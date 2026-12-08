@@ -1,0 +1,8 @@
+Black box: no cancel (P(cancel) = 0.24)
+Neighborhood: 1500 points (gaussian), share of 'no cancel' = 0.97; concepts in the lattice fragment: 4665
+
+Concept 1 (#168): IF total_nights ≥ 3 AND previous_cancellations ≤ 0 AND previous_bookings_not_canceled ≤ 0  →  no cancel
+   extent = 1480 neighbors (support 0.99), purity = 0.97, weighted purity = 0.98, stability = 0.95
+   full intent: total_nights ≥ 3; adults ≥ 1; previous_cancellations ≤ 0; previous_bookings_not_canceled ≤ 0
+
+Quality on an independent neighborhood: fidelity = 0.953, weighted_fidelity = 0.963, coverage = 0.987, precision = 0.964, baseline_const = 0.957, n_concepts = 1, avg_intent_size = 4.000, avg_rule_len = 3.000, n_features_used = 4, lattice_size = 4665, failed = False

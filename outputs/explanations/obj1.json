@@ -1,0 +1,108 @@
+{
+  "prediction": 1,
+  "prediction_name": "cancel",
+  "proba_cancel": 0.9946,
+  "strategy": "gaussian",
+  "seed": 0,
+  "n_neighbors": 1500,
+  "share_same_class_in_neighborhood": 0.94,
+  "alpha": 0.9,
+  "score": "combo",
+  "failed": false,
+  "notes": [],
+  "lattice_fragment_size": 3305,
+  "fit_weighted_fidelity": 0.9713,
+  "concepts": [
+    {
+      "id": 36,
+      "rule": "lead_time ≥ 77 AND previous_bookings_not_canceled ≤ 0 AND total_of_special_requests ≤ 2",
+      "intent": [
+        "lead_time ≥ 77",
+        "adults ≥ 1",
+        "adr < 148",
+        "previous_bookings_not_canceled ≤ 0",
+        "total_of_special_requests ≤ 2"
+      ],
+      "extent_size": 1486,
+      "extent_sample_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": 0.9907,
+      "purity": 0.9401,
+      "weighted_purity": 0.9744,
+      "weighted_fidelity": 0.9713,
+      "stability": 1.0,
+      "more_general": [
+        {
+          "concept": 26,
+          "n": 1488,
+          "purity": 0.94,
+          "rule": "previous_bookings_not_canceled ≤ 0 AND total_of_special_requests ≤ 2",
+          "removed": "lead_time ≥ 77"
+        },
+        {
+          "concept": 29,
+          "n": 1488,
+          "purity": 0.94,
+          "rule": "lead_time ≥ 77 AND previous_bookings_not_canceled ≤ 1 AND total_of_special_requests ≤ 2",
+          "removed": "previous_bookings_not_canceled ≤ 0"
+        },
+        {
+          "concept": 17,
+          "n": 1491,
+          "purity": 0.94,
+          "rule": "lead_time ≥ 77 AND previous_bookings_not_canceled ≤ 0",
+          "removed": "total_of_special_requests ≤ 2"
+        }
+      ],
+      "more_specific": [
+        {
+          "concept": 249,
+          "n": 1432,
+          "purity": 0.941,
+          "rule": "lead_time ≥ 77 AND previous_bookings_not_canceled ≤ 0 AND total_of_special_requests ≤ 1",
+          "added": "total_of_special_requests ≤ 1"
+        },
+        {
+          "concept": 607,
+          "n": 1360,
+          "purity": 0.94,
+          "rule": "lead_time ≥ 149 AND previous_bookings_not_canceled ≤ 0 AND total_of_special_requests ≤ 2",
+          "added": "lead_time ≥ 149"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "fidelity": 0.9287,
+    "weighted_fidelity": 0.9695,
+    "coverage": 0.9809,
+    "precision": 0.9456,
+    "baseline_const": 0.9447,
+    "n_concepts": 1,
+    "avg_intent_size": 5.0,
+    "avg_rule_len": 3.0,
+    "n_features_used": 5,
+    "lattice_size": 3305,
+    "failed": false
+  }
+}

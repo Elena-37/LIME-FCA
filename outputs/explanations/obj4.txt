@@ -1,0 +1,8 @@
+Black box: cancel (P(cancel) = 0.75)
+Neighborhood: 1500 points (gaussian), share of 'cancel' = 0.73; concepts in the lattice fragment: 1616
+
+Concept 1 (#1464): IF total_of_special_requests ≤ 0 AND deposit_type = No Deposit AND market_segment = Online TA  →  cancel
+   extent = 1177 neighbors (support 0.78), purity = 0.91, weighted purity = 0.91, stability = 0.9
+   full intent: lead_time ≥ 34; total_nights ≥ 5; adults ≥ 1; adr < 115; total_of_special_requests ≤ 0; deposit_type = No Deposit; market_segment = Online TA
+
+Quality on an independent neighborhood: fidelity = 0.914, weighted_fidelity = 0.920, coverage = 0.982, precision = 0.907, baseline_const = 0.725, n_concepts = 1, avg_intent_size = 7.000, avg_rule_len = 3.000, n_features_used = 7, lattice_size = 1616, failed = False

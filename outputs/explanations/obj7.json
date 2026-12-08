@@ -1,0 +1,100 @@
+{
+  "prediction": 0,
+  "prediction_name": "no cancel",
+  "proba_cancel": 0.2371,
+  "strategy": "gaussian",
+  "seed": 0,
+  "n_neighbors": 1500,
+  "share_same_class_in_neighborhood": 0.967,
+  "alpha": 0.9,
+  "score": "combo",
+  "failed": false,
+  "notes": [],
+  "lattice_fragment_size": 4665,
+  "fit_weighted_fidelity": 0.9773,
+  "concepts": [
+    {
+      "id": 168,
+      "rule": "total_nights ≥ 3 AND previous_cancellations ≤ 0 AND previous_bookings_not_canceled ≤ 0",
+      "intent": [
+        "total_nights ≥ 3",
+        "adults ≥ 1",
+        "previous_cancellations ≤ 0",
+        "previous_bookings_not_canceled ≤ 0"
+      ],
+      "extent_size": 1480,
+      "extent_sample_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": 0.9867,
+      "purity": 0.975,
+      "weighted_purity": 0.9805,
+      "weighted_fidelity": 0.9773,
+      "stability": 0.95,
+      "more_general": [
+        {
+          "concept": 153,
+          "n": 1481,
+          "purity": 0.975,
+          "rule": "previous_cancellations ≤ 0 AND previous_bookings_not_canceled ≤ 0",
+          "removed": "total_nights ≥ 3"
+        },
+        {
+          "concept": 136,
+          "n": 1482,
+          "purity": 0.975,
+          "rule": "total_nights ≥ 3 AND previous_cancellations ≤ 0 AND previous_bookings_not_canceled ≤ 1",
+          "removed": "previous_bookings_not_canceled ≤ 0"
+        },
+        {
+          "concept": 18,
+          "n": 1492,
+          "purity": 0.967,
+          "rule": "total_nights ≥ 3 AND previous_bookings_not_canceled ≤ 0",
+          "removed": "previous_cancellations ≤ 0"
+        }
+      ],
+      "more_specific": [
+        {
+          "concept": 214,
+          "n": 1476,
+          "purity": 0.976,
+          "rule": "total_nights ≥ 4 AND previous_cancellations ≤ 0 AND previous_bookings_not_canceled ≤ 0",
+          "added": "total_nights ≥ 4"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "fidelity": 0.9527,
+    "weighted_fidelity": 0.9631,
+    "coverage": 0.9875,
+    "precision": 0.9639,
+    "baseline_const": 0.9567,
+    "n_concepts": 1,
+    "avg_intent_size": 4.0,
+    "avg_rule_len": 3.0,
+    "n_features_used": 4,
+    "lattice_size": 4665,
+    "failed": false
+  }
+}

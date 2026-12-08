@@ -1,0 +1,212 @@
+{
+  "prediction": 0,
+  "prediction_name": "no cancel",
+  "proba_cancel": 0.2636,
+  "strategy": "gaussian",
+  "seed": 0,
+  "n_neighbors": 1500,
+  "share_same_class_in_neighborhood": 0.945,
+  "alpha": 0.9,
+  "score": "combo",
+  "failed": false,
+  "notes": [],
+  "lattice_fragment_size": 8154,
+  "fit_weighted_fidelity": 0.9534,
+  "concepts": [
+    {
+      "id": 57,
+      "rule": "lead_time ≤ 148 AND previous_bookings_not_canceled ≤ 0 AND is_repeated_guest = no",
+      "intent": [
+        "lead_time ≤ 148",
+        "adults ≥ 1",
+        "previous_bookings_not_canceled ≤ 0",
+        "is_repeated_guest = no"
+      ],
+      "extent_size": 1482,
+      "extent_sample_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": 0.988,
+      "purity": 0.944,
+      "weighted_purity": 0.9533,
+      "weighted_fidelity": 0.9456,
+      "stability": 1.0,
+      "more_general": [
+        {
+          "concept": 46,
+          "n": 1484,
+          "purity": 0.944,
+          "rule": "lead_time ≤ 148 AND previous_bookings_not_canceled ≤ 1 AND is_repeated_guest = no",
+          "removed": "previous_bookings_not_canceled ≤ 0"
+        },
+        {
+          "concept": 49,
+          "n": 1484,
+          "purity": 0.944,
+          "rule": "previous_bookings_not_canceled ≤ 0 AND is_repeated_guest = no",
+          "removed": "lead_time ≤ 148"
+        },
+        {
+          "concept": 14,
+          "n": 1491,
+          "purity": 0.944,
+          "rule": "lead_time ≤ 148 AND previous_bookings_not_canceled ≤ 0",
+          "removed": "is_repeated_guest = no"
+        }
+      ],
+      "more_specific": [
+        {
+          "concept": 889,
+          "n": 1326,
+          "purity": 0.952,
+          "rule": "lead_time ≤ 76 AND previous_bookings_not_canceled ≤ 0 AND is_repeated_guest = no",
+          "added": "lead_time ≤ 76"
+        },
+        {
+          "concept": 3042,
+          "n": 928,
+          "purity": 0.918,
+          "rule": "lead_time ∈ [9, 148] AND previous_bookings_not_canceled ≤ 0 AND is_repeated_guest = no",
+          "added": "lead_time ∈ [9, 148]"
+        },
+        {
+          "concept": 3074,
+          "n": 926,
+          "purity": 0.933,
+          "rule": "adr ≥ 90 AND previous_bookings_not_canceled ≤ 0 AND is_repeated_guest = no",
+          "added": "adr ≥ 90"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "rule": "lead_time ≤ 148 AND kids ≤ 1 AND previous_cancellations ≤ 0",
+      "intent": [
+        "lead_time ≤ 148",
+        "adults ≥ 1",
+        "kids ≤ 1",
+        "previous_cancellations ≤ 0"
+      ],
+      "extent_size": 1467,
+      "extent_sample_ids": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "support": 0.978,
+      "purity": 0.9509,
+      "weighted_purity": 0.9566,
+      "weighted_fidelity": 0.955,
+      "stability": 0.975,
+      "more_general": [
+        {
+          "concept": 115,
+          "n": 1468,
+          "purity": 0.951,
+          "rule": "kids ≤ 1 AND previous_cancellations ≤ 0",
+          "removed": "lead_time ≤ 148"
+        },
+        {
+          "concept": 72,
+          "n": 1479,
+          "purity": 0.944,
+          "rule": "lead_time ≤ 148 AND kids ≤ 1",
+          "removed": "previous_cancellations ≤ 0"
+        },
+        {
+          "concept": 35,
+          "n": 1486,
+          "purity": 0.952,
+          "rule": "lead_time ≤ 148 AND previous_cancellations ≤ 0",
+          "removed": "kids ≤ 1"
+        }
+      ],
+      "more_specific": [
+        {
+          "concept": 271,
+          "n": 1444,
+          "purity": 0.951,
+          "rule": "lead_time ≤ 148 AND kids ≤ 0 AND previous_cancellations ≤ 0",
+          "added": "kids ≤ 0"
+        },
+        {
+          "concept": 533,
+          "n": 1409,
+          "purity": 0.951,
+          "rule": "adults ≥ 2 AND kids ≤ 1 AND previous_cancellations ≤ 0",
+          "added": "adults ≥ 2"
+        },
+        {
+          "concept": 999,
+          "n": 1308,
+          "purity": 0.959,
+          "rule": "lead_time ≤ 76 AND kids ≤ 1 AND previous_cancellations ≤ 0",
+          "added": "lead_time ≤ 76"
+        },
+        {
+          "concept": 1355,
+          "n": 1272,
+          "purity": 0.947,
+          "rule": "kids ≤ 1 AND adr ≥ 69 AND previous_cancellations ≤ 0",
+          "added": "adr ≥ 69"
+        },
+        {
+          "concept": 3114,
+          "n": 921,
+          "purity": 0.924,
+          "rule": "lead_time ∈ [9, 148] AND kids ≤ 1 AND previous_cancellations ≤ 0",
+          "added": "lead_time ∈ [9, 148]"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "fidelity": 0.9373,
+    "weighted_fidelity": 0.9497,
+    "coverage": 0.9993,
+    "precision": 0.938,
+    "baseline_const": 0.938,
+    "n_concepts": 2,
+    "avg_intent_size": 4.0,
+    "avg_rule_len": 3.0,
+    "n_features_used": 6,
+    "lattice_size": 8154,
+    "failed": false
+  }
+}

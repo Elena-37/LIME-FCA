@@ -1,0 +1,9 @@
+Black box: cancel (P(cancel) = 0.53)
+Neighborhood: 1500 points (gaussian), share of 'cancel' = 0.48; concepts in the lattice fragment: 5761
+FAILED: no concept with purity ≥ 0.9; x is probably near the decision boundary (share of f(x) among neighbors = 0.48)
+
+Concept 1 (#0): IF (whole neighborhood)  →  cancel
+   extent = 1500 neighbors (support 1.00), purity = 0.48, weighted purity = 0.50, stability = None
+   full intent: total_nights ≥ 2; adults ≥ 1
+
+Quality on an independent neighborhood: fidelity = 0.500, weighted_fidelity = 0.528, coverage = 1.000, precision = 0.500, baseline_const = 0.500, n_concepts = 0, avg_intent_size = 0.000, avg_rule_len = 0.000, n_features_used = 2, lattice_size = 5761, failed = True

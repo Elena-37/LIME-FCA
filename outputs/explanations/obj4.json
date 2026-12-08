@@ -1,0 +1,95 @@
+{
+  "prediction": 1,
+  "prediction_name": "cancel",
+  "proba_cancel": 0.7474,
+  "strategy": "gaussian",
+  "seed": 0,
+  "n_neighbors": 1500,
+  "share_same_class_in_neighborhood": 0.727,
+  "alpha": 0.9,
+  "score": "combo",
+  "failed": false,
+  "notes": [],
+  "lattice_fragment_size": 1616,
+  "fit_weighted_fidelity": 0.9184,
+  "concepts": [
+    {
+      "id": 1464,
+      "rule": "total_of_special_requests ≤ 0 AND deposit_type = No Deposit AND market_segment = Online TA",
+      "intent": [
+        "lead_time ≥ 34",
+        "total_nights ≥ 5",
+        "adults ≥ 1",
+        "adr < 115",
+        "total_of_special_requests ≤ 0",
+        "deposit_type = No Deposit",
+        "market_segment = Online TA"
+      ],
+      "extent_size": 1177,
+      "extent_sample_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        23,
+        24
+      ],
+      "support": 0.7847,
+      "purity": 0.9082,
+      "weighted_purity": 0.9119,
+      "weighted_fidelity": 0.9184,
+      "stability": 0.9,
+      "more_general": [
+        {
+          "concept": 1461,
+          "n": 1180,
+          "purity": 0.908,
+          "rule": "total_of_special_requests ≤ 0 AND market_segment = Online TA",
+          "removed": "deposit_type = No Deposit"
+        },
+        {
+          "concept": 973,
+          "n": 1300,
+          "purity": 0.83,
+          "rule": "total_of_special_requests ≤ 1 AND deposit_type = No Deposit AND market_segment = Online TA",
+          "removed": "total_of_special_requests ≤ 0"
+        },
+        {
+          "concept": 957,
+          "n": 1301,
+          "purity": 0.823,
+          "rule": "total_of_special_requests ≤ 0 AND deposit_type = No Deposit",
+          "removed": "market_segment = Online TA"
+        }
+      ],
+      "more_specific": []
+    }
+  ],
+  "metrics": {
+    "fidelity": 0.914,
+    "weighted_fidelity": 0.9202,
+    "coverage": 0.9816,
+    "precision": 0.9073,
+    "baseline_const": 0.7247,
+    "n_concepts": 1,
+    "avg_intent_size": 7.0,
+    "avg_rule_len": 3.0,
+    "n_features_used": 7,
+    "lattice_size": 1616,
+    "failed": false
+  }
+}

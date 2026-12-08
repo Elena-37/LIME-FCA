@@ -1,0 +1,112 @@
+{
+  "prediction": 0,
+  "prediction_name": "no cancel",
+  "proba_cancel": 0.4937,
+  "strategy": "gaussian",
+  "seed": 0,
+  "n_neighbors": 1500,
+  "share_same_class_in_neighborhood": 0.401,
+  "alpha": 0.9,
+  "score": "combo",
+  "failed": true,
+  "notes": [
+    "no concept with purity ≥ 0.9; x is probably near the decision boundary (share of f(x) among neighbors = 0.40)"
+  ],
+  "lattice_fragment_size": 5868,
+  "fit_weighted_fidelity": 0.3674,
+  "concepts": [
+    {
+      "id": 0,
+      "rule": "(whole neighborhood)",
+      "intent": [
+        "adults ≥ 1"
+      ],
+      "extent_size": 1500,
+      "extent_sample_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": 1.0,
+      "purity": 0.4013,
+      "weighted_purity": 0.3674,
+      "weighted_fidelity": 0.3674,
+      "stability": null,
+      "more_general": [],
+      "more_specific": [
+        {
+          "concept": 1,
+          "n": 1499,
+          "purity": 0.402,
+          "rule": "total_nights ≥ 2",
+          "added": "total_nights ≥ 2"
+        },
+        {
+          "concept": 2,
+          "n": 1497,
+          "purity": 0.401,
+          "rule": "previous_bookings_not_canceled ≤ 3",
+          "added": "previous_bookings_not_canceled ≤ 3"
+        },
+        {
+          "concept": 8,
+          "n": 1495,
+          "purity": 0.399,
+          "rule": "total_of_special_requests ≤ 2",
+          "added": "total_of_special_requests ≤ 2"
+        },
+        {
+          "concept": 11,
+          "n": 1494,
+          "purity": 0.402,
+          "rule": "deposit_type = No Deposit",
+          "added": "deposit_type = No Deposit"
+        },
+        {
+          "concept": 21,
+          "n": 1491,
+          "purity": 0.4,
+          "rule": "is_repeated_guest = no",
+          "added": "is_repeated_guest = no"
+        },
+        {
+          "concept": 37,
+          "n": 1488,
+          "purity": 0.405,
+          "rule": "previous_cancellations ≤ 0",
+          "added": "previous_cancellations ≤ 0"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "fidelity": 0.4,
+    "weighted_fidelity": 0.3601,
+    "coverage": 1.0,
+    "precision": 0.4,
+    "baseline_const": 0.4,
+    "n_concepts": 0,
+    "avg_intent_size": 0.0,
+    "avg_rule_len": 0.0,
+    "n_features_used": 1,
+    "lattice_size": 5868,
+    "failed": true
+  }
+}

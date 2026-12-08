@@ -1,0 +1,8 @@
+Black box: cancel (P(cancel) = 0.97)
+Neighborhood: 1500 points (gaussian), share of 'cancel' = 0.78; concepts in the lattice fragment: 2921
+
+Concept 1 (#1128): IF lead_time ≥ 149 AND previous_cancellations ≥ 1 AND previous_bookings_not_canceled ≤ 0  →  cancel
+   extent = 1148 neighbors (support 0.77), purity = 1.00, weighted purity = 1.00, stability = 0.875
+   full intent: lead_time ≥ 149; adults ≥ 1; adr < 148; previous_cancellations ≥ 1; previous_bookings_not_canceled ≤ 0
+
+Quality on an independent neighborhood: fidelity = 0.977, weighted_fidelity = 0.988, coverage = 0.970, precision = 1.000, baseline_const = 0.777, n_concepts = 1, avg_intent_size = 5.000, avg_rule_len = 3.000, n_features_used = 5, lattice_size = 2921, failed = False
